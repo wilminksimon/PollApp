@@ -1,7 +1,7 @@
 // Mulish
 @font-face {
   font-family: 'Mulish';
-  src: url('./fonts/Mulish/Mulish-VariableFont_wght.ttf')
+  src: url('/public/fonts/Mulish/Mulish-VariableFont_wght.ttf')
     format('truetype');
   font-weight: 200 1000;
   font-style: normal;
@@ -11,7 +11,7 @@
 // Nerko One
 @font-face {
   font-family: 'Nerko One';
-  src: url('./fonts/Nerko_One/NerkoOne-Regular.ttf')
+  src: url('/public/fonts/Nerko_One/NerkoOne-Regular.ttf')
     format('truetype');
   font-weight: 400;
   font-style: normal;
@@ -21,7 +21,7 @@
 // Nokora
 @font-face {
   font-family: 'Nokora';
-  src: url('./fonts/Nokora/Nokora-VariableFont_wght.ttf')
+  src: url('/public/fonts/Nokora/Nokora-VariableFont_wght.ttf')
     format('truetype');
   font-weight: 100 900;
   font-style: normal;
