@@ -1,1 +1,6 @@
 @use '../../../styles/abstracts/use-abstracts' as *;
+
+p {
+    color: var(--color-purple-primary);
+    font-family: Nerko One;
+}
